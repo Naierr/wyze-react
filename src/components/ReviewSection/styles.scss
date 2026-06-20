@@ -1,0 +1,19 @@
+.review-section {
+  @apply flex flex-col;
+  gap: var(--spacing-lg);
+}
+
+.review-section-title {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--color-step-label);
+  opacity: 0.65;
+}
+
+.review-section-lines {
+  @apply flex flex-col;
+  gap: var(--spacing-lg);
+}

@@ -1,0 +1,38 @@
+@import '../tokens/index.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-title antialiased;
+    margin: 0;
+    background: var(--color-surface);
+    min-block-size: 100vh;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  ::selection {
+    background: var(--color-wyze-purple);
+    color: var(--color-common-white);
+  }
+}

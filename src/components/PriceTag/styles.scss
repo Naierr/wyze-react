@@ -1,0 +1,33 @@
+.price-tag {
+  @apply inline-flex items-baseline;
+  gap: var(--spacing-sm);
+  letter-spacing: 0.6px;
+}
+
+.price-tag-compare {
+  font-size: 16px;
+  color: var(--color-price-compare);
+  text-decoration: line-through;
+  white-space: nowrap;
+}
+
+.price-tag-active {
+  font-size: 16px;
+  color: var(--color-price-active);
+  white-space: nowrap;
+}
+
+.price-tag-free {
+  color: var(--color-accent-green);
+  font-weight: 600;
+}
+
+/* ── Compact variant for the review panel ─────────────── */
+.price-tag-review {
+  @apply justify-end;
+}
+
+.price-tag-review .price-tag-compare,
+.price-tag-review .price-tag-active {
+  font-size: 14px;
+}

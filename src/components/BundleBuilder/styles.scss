@@ -1,0 +1,44 @@
+.bundle-builder {
+  @apply w-full;
+  padding: var(--spacing-3xl) var(--spacing-2xl);
+}
+
+.bundle-builder-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 25rem;
+  gap: var(--spacing-3xl);
+  align-items: start;
+  max-inline-size: 90rem; /* ~1440px design width */
+  margin-inline: auto;
+}
+
+/* Keep the review panel in view while scrolling the builder on desktop. */
+.bundle-builder-aside {
+  position: sticky;
+  inset-block-start: var(--spacing-2xl);
+}
+
+/* Below ~1024px the side-by-side split squeezes the builder, so collapse to a
+   single column with the review beneath it. */
+@screen lg {
+  .bundle-builder-inner {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
+  }
+
+  .bundle-builder-aside {
+    position: static;
+  }
+}
+
+@screen md {
+  .bundle-builder {
+    padding: var(--spacing-2xl) var(--spacing-xl);
+  }
+}
+
+@screen sm {
+  .bundle-builder {
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+}

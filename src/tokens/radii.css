@@ -1,0 +1,8 @@
+:root {
+  --radius-chip: 2px; /* variant chips */
+  --radius-stepper: 4px; /* stepper buttons */
+  --radius-button: 7px; /* "Next" / "Checkout" buttons */
+  --radius-card: 10px; /* product cards, panels */
+  --radius-badge: 10px; /* discount badge pill */
+  --radius-full: 9999px;
+}

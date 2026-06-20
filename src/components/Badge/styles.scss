@@ -1,0 +1,11 @@
+.badge {
+  @apply inline-flex items-center justify-center;
+  padding: 2px 6px;
+  background: var(--color-wyze-purple);
+  color: var(--color-common-white);
+  border-radius: var(--radius-badge);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 15px;
+  white-space: nowrap;
+}

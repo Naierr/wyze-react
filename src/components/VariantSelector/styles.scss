@@ -1,0 +1,43 @@
+.variant-selector {
+  @apply flex flex-wrap items-center;
+  gap: var(--spacing-xs);
+}
+
+.variant-chip {
+  @apply inline-flex items-center;
+  gap: var(--spacing-xs);
+  padding: 1px 4px;
+  min-block-size: 26px;
+  background: var(--color-common-white);
+  border: 0.5px solid var(--color-chip-border);
+  border-radius: var(--radius-chip);
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.variant-chip:hover {
+  border-color: var(--color-accent-green);
+}
+
+.variant-chip-active {
+  background: var(--color-accent-green-bg);
+  border-color: var(--color-accent-green);
+}
+
+.variant-chip-swatch {
+  @apply shrink-0;
+  inline-size: 20px;
+  block-size: 20px;
+  border-radius: 4px;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+.variant-chip-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  color: var(--color-title);
+  white-space: nowrap;
+}

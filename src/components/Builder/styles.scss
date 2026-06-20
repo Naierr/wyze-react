@@ -1,0 +1,44 @@
+.builder {
+  @apply flex flex-col;
+  gap: 0.8125rem; /* 13px */
+  inline-size: 100%;
+}
+
+/* "Let's get started!" only appears on the mobile composition. */
+.builder-heading {
+  display: none;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--color-ink);
+}
+
+.builder-steps {
+  @apply flex flex-col;
+  gap: 0.8125rem; /* 13px */
+}
+
+.builder-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: var(--spacing-xl);
+  inline-size: 100%;
+}
+
+@screen md {
+  .builder-heading {
+    display: block;
+  }
+
+  .builder-products {
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: var(--spacing-lg);
+  }
+}
+
+@screen sm {
+  .builder-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

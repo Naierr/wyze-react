@@ -1,0 +1,39 @@
+.review-panel {
+  @apply flex flex-col;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2xl);
+  background: var(--color-panel-bg);
+  border-radius: var(--radius-card);
+}
+
+.review-panel-head {
+  @apply flex flex-col;
+  gap: var(--spacing-sm);
+}
+
+.review-panel-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.review-panel-subtitle {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--color-muted);
+}
+
+.review-panel-sections {
+  @apply flex flex-col;
+  gap: var(--spacing-2xl);
+}
+
+.review-panel-empty {
+  margin: 0;
+  padding-block: var(--spacing-2xl);
+  font-size: 14px;
+  text-align: center;
+  color: var(--color-muted);
+}

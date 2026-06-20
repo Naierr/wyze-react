@@ -1,0 +1,13 @@
+:root {
+  /* Spacing scale (rem). The Figma uses a handful of off-scale gaps (11/13/19px)
+     that don't fit a clean ramp — those few are written as rem inline at the call
+     site for fidelity; everything systematic comes from here. */
+  --spacing-xxs: 0.125rem; /* 2px  */
+  --spacing-xs: 0.25rem; /* 4px  */
+  --spacing-sm: 0.375rem; /* 6px  */
+  --spacing-md: 0.5rem; /* 8px  */
+  --spacing-lg: 0.625rem; /* 10px */
+  --spacing-xl: 0.9375rem; /* 15px */
+  --spacing-2xl: 1.25rem; /* 20px */
+  --spacing-3xl: 1.875rem; /* 30px */
+}

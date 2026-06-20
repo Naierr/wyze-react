@@ -1,0 +1,40 @@
+.review-line {
+  @apply flex items-center;
+  gap: var(--spacing-lg);
+}
+
+.review-line-thumb {
+  @apply shrink-0 object-contain;
+  inline-size: 2.25rem; /* 36px */
+  block-size: 2.25rem;
+  border-radius: var(--radius-stepper);
+}
+
+.review-line-name {
+  @apply flex-1 min-w-0;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  color: var(--color-title);
+}
+
+.review-line-tag {
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.review-line-variant {
+  margin-inline-start: var(--spacing-sm);
+  padding: 1px 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-price-active);
+  background: rgba(31, 31, 31, 0.06);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.review-line-controls {
+  @apply flex items-center shrink-0;
+  gap: var(--spacing-xl);
+}

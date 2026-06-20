@@ -1,0 +1,63 @@
+.builder-step {
+  @apply flex flex-col;
+  gap: var(--spacing-xs);
+}
+
+/* The open step lifts onto the blue panel from the design. */
+.builder-step-open {
+  background: var(--color-panel-bg);
+  border-radius: var(--radius-card);
+  padding-block-start: var(--spacing-xl);
+}
+
+.builder-step-eyebrow {
+  margin: 0;
+  padding-inline: var(--spacing-xl);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--color-step-label);
+}
+
+.builder-step-main {
+  @apply flex flex-col;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2xl) var(--spacing-xl);
+  border-block-start: 0.5px solid var(--color-divider);
+}
+
+.builder-step-body {
+  @apply flex flex-col;
+  gap: var(--spacing-xl);
+}
+
+.builder-step-next {
+  @apply inline-flex items-center justify-center self-center;
+  padding: 5px 24px;
+  margin-block-start: var(--spacing-xs);
+  background: var(--color-surface);
+  border: 1px solid var(--color-wyze-purple);
+  border-radius: var(--radius-button);
+  color: var(--color-wyze-purple);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.builder-step-next:hover,
+.builder-step-next:focus-visible {
+  background: var(--color-wyze-purple);
+  color: var(--color-common-white);
+  outline: none;
+}
+
+@screen md {
+  .builder-step-next {
+    inline-size: 100%;
+    font-size: 16px;
+  }
+}

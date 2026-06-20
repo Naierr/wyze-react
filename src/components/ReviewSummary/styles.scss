@@ -1,0 +1,137 @@
+.review-summary {
+  @apply flex flex-col;
+  gap: var(--spacing-xl);
+}
+
+/* ── Shipping row ─────────────────────────────────────── */
+.review-summary-shipping {
+  @apply flex items-center;
+  gap: var(--spacing-lg);
+  padding-block-start: var(--spacing-xl);
+  border-block-start: 0.5px solid rgba(31, 31, 31, 0.15);
+}
+
+.review-summary-shipping-icon {
+  @apply shrink-0;
+  inline-size: 2rem;
+  block-size: 2rem;
+}
+
+.review-summary-shipping-label {
+  @apply flex-1;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-title);
+}
+
+/* ── Guarantee ────────────────────────────────────────── */
+.review-summary-guarantee {
+  @apply flex items-center;
+  gap: var(--spacing-lg);
+}
+
+.review-summary-guarantee-badge {
+  @apply shrink-0 object-contain;
+  inline-size: 4rem;
+  block-size: 4rem;
+}
+
+.review-summary-guarantee-text {
+  @apply flex flex-col;
+  gap: var(--spacing-xxs);
+}
+
+.review-summary-guarantee-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-title);
+}
+
+.review-summary-guarantee-desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+
+/* ── Financing + total ────────────────────────────────── */
+.review-summary-totals {
+  @apply flex items-center justify-between flex-wrap;
+  gap: var(--spacing-md);
+}
+
+.review-summary-financing {
+  @apply inline-flex items-center;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-common-white);
+  background: var(--color-wyze-purple);
+  border-radius: var(--radius-stepper);
+}
+
+.review-summary-amounts {
+  @apply inline-flex items-baseline;
+  gap: var(--spacing-md);
+}
+
+.review-summary-compare {
+  font-size: 16px;
+  color: var(--color-price-active);
+  text-decoration: line-through;
+}
+
+.review-summary-total {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-wyze-purple);
+}
+
+/* ── Savings callout ──────────────────────────────────── */
+.review-summary-savings {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-wyze-purple);
+}
+
+/* ── CTA + save ───────────────────────────────────────── */
+.review-summary-checkout {
+  @apply inline-flex items-center justify-center w-full;
+  padding: 12px 24px;
+  background: var(--color-wyze-purple);
+  color: var(--color-common-white);
+  border: none;
+  border-radius: var(--radius-button);
+  font-size: 18px;
+  font-weight: 600;
+  transition:
+    filter 0.15s ease,
+    transform 0.15s ease;
+}
+
+.review-summary-checkout:hover {
+  filter: brightness(1.08);
+}
+
+.review-summary-checkout:active {
+  transform: translateY(1px);
+}
+
+.review-summary-save {
+  @apply self-center;
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--color-price-active);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.review-summary-save:hover {
+  color: var(--color-wyze-purple);
+}

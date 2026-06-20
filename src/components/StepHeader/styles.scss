@@ -1,0 +1,64 @@
+.step-header {
+  @apply flex items-center justify-between w-full;
+  gap: var(--spacing-md);
+  padding: 0;
+  background: none;
+  border: none;
+  text-align: start;
+}
+
+.step-header-lead {
+  @apply flex items-center min-w-0;
+  gap: var(--spacing-md);
+}
+
+.step-header-icon {
+  @apply shrink-0;
+  inline-size: 30px;
+  block-size: 30px;
+  color: #6f7882;
+  stroke-width: 1.5;
+}
+
+.step-header-title {
+  @apply truncate;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: var(--color-ink);
+}
+
+.step-header-indicator {
+  @apply flex items-center shrink-0;
+  gap: var(--spacing-xs);
+  color: var(--color-wyze-purple);
+}
+
+.step-header-count {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.step-header-caret {
+  @apply shrink-0;
+  color: var(--color-wyze-purple);
+}
+
+/* ── Tablet / phone: dial the title down ──────────────── */
+@screen md {
+  .step-header-title {
+    font-size: 20px;
+  }
+
+  .step-header-icon {
+    inline-size: 26px;
+    block-size: 26px;
+  }
+}
+
+@screen sm {
+  .step-header-title {
+    font-size: 18px;
+  }
+}

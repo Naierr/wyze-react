@@ -1,0 +1,34 @@
+:root {
+  /* ── Brand ──────────────────────────────────────── */
+  --color-wyze-purple: #4e2fd2;
+  --color-wyze-purple-soft: rgba(78, 47, 210, 0.7); /* selected card border */
+
+  /* ── Surfaces ───────────────────────────────────── */
+  --color-panel-bg: #edf4ff; /* the light-blue builder / review surface */
+  --color-surface: #ffffff;
+  --color-divider: rgba(31, 31, 31, 0.5); /* hairline between accordion steps */
+
+  /* ── Text ───────────────────────────────────────── */
+  --color-ink: #0b0d10; /* obsidian — step titles, qty value */
+  --color-title: #1f1f1f; /* product titles, chip labels */
+  --color-muted: rgba(31, 31, 31, 0.75); /* descriptions */
+  --color-step-label: #484848; /* "STEP X OF 4" */
+
+  /* ── Pricing ────────────────────────────────────── */
+  --color-price-compare: #d8392b; /* struck-through compare-at (red) */
+  --color-price-active: #575757; /* active price (grey) */
+
+  /* ── Accents ────────────────────────────────────── */
+  --color-accent-green: #0aa288; /* "FREE", active variant chip border */
+  --color-accent-green-bg: rgba(29, 240, 187, 0.04);
+  --color-chip-border: #cccccc;
+
+  /* ── Quantity stepper ───────────────────────────── */
+  --color-stepper-fill: #f0f4f7; /* enabled button bg */
+  --color-stepper-icon: #525963; /* enabled icon */
+  --color-stepper-disabled-border: #e6ebf0;
+  --color-stepper-disabled-icon: #ced6de;
+
+  --color-common-white: #ffffff;
+  --color-common-black: #000000;
+}

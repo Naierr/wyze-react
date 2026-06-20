@@ -1,0 +1,7 @@
+:root {
+  /* The Figma is set in Gilroy (commercial, not redistributable). We ship Plus
+     Jakarta Sans as a close geometric substitute, loaded via @fontsource in
+     main.tsx. Tailwind's `font-sans` maps to this variable, so swapping in the
+     real Gilroy is a one-line change here (+ the @font-face). See src/fonts/README.md. */
+  --font-gilroy: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+}

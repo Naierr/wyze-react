@@ -1,0 +1,56 @@
+.quantity-stepper {
+  @apply inline-flex items-center justify-center;
+  gap: var(--spacing-lg);
+}
+
+.quantity-stepper-button {
+  @apply inline-flex items-center justify-center shrink-0;
+  inline-size: 20px;
+  block-size: 20px;
+  border-radius: var(--radius-stepper);
+  border: 2px solid transparent;
+  background: var(--color-stepper-fill);
+  color: var(--color-stepper-icon);
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.quantity-stepper-button:hover:not(:disabled) {
+  background: #e4ebf1;
+}
+
+/* Floor state: minus goes white/outlined with a faint glyph, matching the design's
+   "can't go lower" look. */
+.quantity-stepper-minus:disabled {
+  background: var(--color-common-white);
+  border-color: var(--color-stepper-disabled-border);
+  color: var(--color-stepper-disabled-icon);
+  cursor: not-allowed;
+}
+
+.quantity-stepper-plus:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.quantity-stepper-value {
+  @apply inline-flex items-center justify-center;
+  min-inline-size: 0.875rem;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--color-ink);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Compact variant for the review panel ─────────────── */
+.quantity-stepper-review {
+  gap: var(--spacing-md);
+}
+
+.quantity-stepper-review .quantity-stepper-value {
+  font-size: 14px;
+}
